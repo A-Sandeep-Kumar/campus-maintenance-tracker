@@ -18,3 +18,9 @@ venv/
 # OS files
 .DS_Store
 Thumbs.db
+
+test_validators.py
+test_services.py
+test_db.py
+
+
